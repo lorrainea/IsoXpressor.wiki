@@ -15,7 +15,7 @@ where 'directory_containing_downloaded_chromosomes' is the folder where all the 
 IsoXtractor also requires a directory of reads, where a single read (or more) belong to a certain condtion.
 For Macaca mulatta, these reads can be download [here](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE86938).
 
-For the sake of this example we will make use of the following reads which can be downloaded from [here](https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?cmd=dload&run_list=SRR4242890,SRR4242891,SRR4242892,SRR4242893,SRR4242894&format=fasta): 
+For the sake of this example we will make use of the following 5 reads which can all be downloaded from [here](https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?cmd=dload&run_list=SRR4242890,SRR4242891,SRR4242892,SRR4242893,SRR4242894&format=fasta): 
 1. GSM2310522 (2 Cell RNA-seq)
 
 2. GSM2310523 (4 Cell RNA-seq)
@@ -24,7 +24,7 @@ For the sake of this example we will make use of the following reads which can b
 
 4. GSM2310525 (Morula RNA-seq)
 
-5. GSM2310526 (Blastulla RNA-seq)
+5. GSM2310526 (Blastula RNA-seq)
 
 All these downloaded reads should be **unzipped** and placed into a single folder containing no other files. For the sake of this example, this folder will be named **reads**.
 
