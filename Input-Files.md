@@ -2,11 +2,11 @@
 
 IsoXtractor requires a whole genome to be input. For example the genome of Macaca mulatta (Rhesus monkey) can be found [here](https://www.ncbi.nlm.nih.gov/genome?term=macaca%20mulatta) as seperate chromosomes. These can be downloaded and concatenated using:
 
-`cd 'directory of downloaded chromosomes'`
+`cd 'directory_containing_downloaded_chromosomes'`
 
 `cat * > macaca.fa`
 
-where 'directory of downloaded chromosomes' is the folder where all the chromosomes have been download to. Note that this folder should only contain the chromosomes and no other files.
+where 'directory_containing_downloaded_chromosomes' is the folder where all the chromosomes have been download to. Note that this folder should only contain the chromosomes and no other files.
 
 ***
 
