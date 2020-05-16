@@ -56,3 +56,4 @@ where SRR1.fasta is the file name corresponding to the downloaded file of GSM231
 
 **SRR5,5**
 
+**Note that although the conditions may not be integers, such as in the case of Macaca mulatta, the reads must be labelled with integers 1-k where k is the number of conditions.**
