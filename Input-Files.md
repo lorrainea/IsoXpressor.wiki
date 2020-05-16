@@ -1,6 +1,6 @@
 ## 1. Genome
 
-IsoXtractor requires a whole genome to be input. For example the genome of Macaca mulatta (Rhesus monkey) can be found [here](https://www.ncbi.nlm.nih.gov/genome?term=macaca%20mulatta) as seperate chromosomes. These can be downloaded and concatenated using:
+IsoXpressor requires a whole genome to be input. For example the genome of Macaca mulatta (Rhesus monkey) can be found [here](https://www.ncbi.nlm.nih.gov/genome?term=macaca%20mulatta) as seperate chromosomes. These can be downloaded and concatenated using:
 
 `cd 'directory_containing_downloaded_chromosomes'`
 
@@ -12,7 +12,7 @@ where 'directory_containing_downloaded_chromosomes' is the folder where all the 
 
 ## 2. Reads Directory
 
-IsoXtractor also requires a directory of reads, where a single read (or more) belong to a certain condtion.
+IsoXpressor also requires a directory of reads, where a single read (or more) belong to a certain condtion.
 For Macaca mulatta, these reads can be download [here](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE86938).
 
 For the sake of this example we will make use of the following 5 reads which can all be downloaded from [here](https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?cmd=dload&run_list=SRR4242890,SRR4242891,SRR4242892,SRR4242893,SRR4242894&format=fasta): 
