@@ -44,7 +44,7 @@ This is a csv file storing the read names (removing the file type) and which con
 
 5. SRR5.fasta
 
-where SRR1.fasta is the file name corresponding to the downloaded file of GSM2310522 and SRR2.fasta is the file name corresponding to the downloaded file of GSM2310523 etc. The conditions file may look like the following:
+where SRR1.fasta is the file name corresponding to the downloaded file of GSM2310522 and SRR2.fasta is the file name corresponding to the downloaded file of GSM2310523 etc. The conditions file may look like the following and be saved in a file named **conditions.csv**:
 
 **SRR1,1**
 
