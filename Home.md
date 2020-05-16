@@ -1,4 +1,4 @@
-## IsoXtractor: Finding Conserved Non-coding Elements in Genomes
+## IsoXtractor: A tool to assess transcriptional activity within isochores
 Copyright (C) 2020 Lorraine A. K. Ayad
 
 Description: Given an input genome, a directory with read files and a conditions file (denoting which read corresponds to which condition), IsoXtractor assesses the transcriptional activity within the isochores of the genome by computing the average TPM (Transcripts Per Kilobase Million) or RPKM (Reads Per Kilobase Million) metric for the number of reads identified in each isochore for each condition.
