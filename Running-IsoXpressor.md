@@ -1,12 +1,12 @@
 ## Installation
 
-To install IsoXtractor simply run the following command from within the downloaded IsoXtractor directory.
+To install IsoXpressor simply run the following command from within the downloaded IsoXtractor directory.
 
 `sudo ./pre-install.sh`
 
 ## Parameters
 ```
-usage: IsoXtractor.py [-h] -g GENOME -r READS_DIR -o OUTPUT_DIR -c CONDITIONS
+usage: IsoXpressor.py [-h] -g GENOME -r READS_DIR -o OUTPUT_DIR -c CONDITIONS
                       [-w WINDOW_SIZE] [-s SEED_ERRORS] [-e TOTAL_ERRORS]
                       [-l SEED_LENGTH] [-a STATISTICAL_ANALYSIS] [-t THREADS]
 
@@ -40,18 +40,18 @@ optional arguments:
 ```
 
 ## Mandatory Parameters 
-The following parameters are mandatory where the first three are described in [Input Files](https://github.com/lorrainea/IsoXtractor/wiki/Input-Files)' page and the OUTPUT_DIR parameter is simply the user's chosen name for the output folder where results will be placed:
+The following parameters are mandatory where the first three are described in [Input Files](https://github.com/lorrainea/IsoXpressor/wiki/Input-Files)' page and the OUTPUT_DIR parameter is simply the user's chosen name for the output folder where results will be placed:
 
 `-g GENOME -r READS_DIR -c CONDITIONS -o OUTPUT_DIR `
 
 ## Optional Parameters for External Tools
 
-IsoXtractor makes use of the external tool [isoSegmenter](https://github.com/bunop/isoSegmenter) which computes isochores in a genome.
+IsoXpressor makes use of the external tool [isoSegmenter](https://github.com/bunop/isoSegmenter) which computes isochores in a genome.
 
 `-w WINDOW_SIZE, --window_size WINDOW_SIZE` is the length in bp of the non-overlapping window size to search for isochores.
    
 
-IsoXtractor also makes use of the external tool [REAL](https://github.com/solonas13/REAL) which aligns reads to a reference genome.
+IsoXpressor also makes use of the external tool [REAL](https://github.com/solonas13/REAL) which aligns reads to a reference genome.
 
 `-l SEED_LENGTH, --seed_length SEED_LENGTH` is the length of the seed in bp used to initially identify similarities between the reads and reference.
 
@@ -60,14 +60,14 @@ IsoXtractor also makes use of the external tool [REAL](https://github.com/solona
 `-e TOTAL_ERRORS, --total_errors TOTAL_ERRORS` is the total number of errors allowed when aligning the read to the reference.
 
 
-## Optional Parameters for IsoXtractor
+## Optional Parameters for IsoXpressor
 
-`-a STATISTICAL_ANALYSIS, --statistical_analysis STATISTICAL_ANALYSIS` allows for the input of two options, either 'TPM' (Transcripts Per Kilobase Million) or 'RPKM' (Reads Per Kilobase Million) (default: 'TPM'). These metrics are commonly used to normalize for sequencing depth and gene length, but for IsoXtractor they are used to normalize for sequencing depth and **isochore** length.
+`-a STATISTICAL_ANALYSIS, --statistical_analysis STATISTICAL_ANALYSIS` allows for the input of two options, either 'TPM' (Transcripts Per Kilobase Million) or 'RPKM' (Reads Per Kilobase Million) (default: 'TPM'). These metrics are commonly used to normalize for sequencing depth and gene length, but for IsoXpressor they are used to normalize for sequencing depth and **isochore** length.
 
 `-t THREADS, --threads THREADS` are simply the number of threads the user desires to use based on their running machine.
 
 
 ## Example run
-The mandatory files for this run can be found in [Input Files](https://github.com/lorrainea/IsoXtractor/wiki/Input-Files) page. We will leave the majority of the optional parameters as default.
+The mandatory files for this run can be found in [Input Files](https://github.com/lorrainea/IsoXpressor/wiki/Input-Files) page. We will leave the majority of the optional parameters as default.
 
-`python IsoXtractor.py -g macaca.ca -r reads -c conditions.csv -t 8 -a RPKM`
+`python IsoXpressor.py -g macaca.ca -r reads -c conditions.csv -t 8 -a RPKM`
