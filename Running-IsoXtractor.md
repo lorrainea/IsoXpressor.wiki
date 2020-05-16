@@ -1,3 +1,9 @@
+## Installation
+
+To install IsoXtractor simply run the following command from within the downloaded IsoXtractor directory.
+
+`./pre-install.sh`
+
 ## Parameters
 ```
 usage: IsoXtractor.py [-h] -g GENOME -r READS_DIR -o OUTPUT_DIR -c CONDITIONS
