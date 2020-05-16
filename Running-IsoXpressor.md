@@ -1,6 +1,6 @@
 ## Installation
 
-To install IsoXpressor simply run the following command from within the downloaded IsoXtractor directory.
+To install IsoXpressor simply run the following command from within the downloaded IsoXpressor directory.
 
 `sudo ./pre-install.sh`
 
