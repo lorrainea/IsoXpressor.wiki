@@ -20,7 +20,7 @@ This csv file contains details of the isochore, including its class, GC level st
 
 ### TPM
 
-|Chromosome|Isochore Class|GC Level|Isochore Start|Isochore End|Isochore Size|condition 2|condition 1|condition 3|condition 5|condition 4|
+|Chromosome|Isochore Class|GC Level|Isochore Start|Isochore End|Isochore Size|condition 1|condition 1|condition 3|condition 4|condition 5|
 |----------|--------------|--------|--------------|------------|-------------|-----------|-----------|----------|----------|--------------|
 10|H2|47.412354|1|2396|2396|38.6506418814|118.194284558|170.951394399|0|10.3398330843|
 10|H2|50.9385|673437|873436|200000|93.2551865134|78.9674198869|78.7991497884|236.304965812|387.469114694|
@@ -31,7 +31,7 @@ This csv file contains details of the isochore, including its class, GC level st
 
 ### RPKM
 
-|Chromosome|Isochore Class|GC Level|Isochore Start|Isochore End|Isochore Size|condition 2|condition 1|condition 3|condition 5|condition 4|
+|Chromosome|Isochore Class|GC Level|Isochore Start|Isochore End|Isochore Size|condition 1|condition 2|condition 3|condition 4|condition 5|
 |----------|--------------|--------|--------------|------------|-------------|-----------|-----------|----------|----------|--------------|
 10|H2|47.412354|1|2396|2396|6.36138743048E-05|0.000196601692809|0.000277139194686|0|1.51868160135E-05|
 10|H2|50.9385|673437|873436|200000|0.000153485774734|0.000131352615607|0.000127745860109|0.000363618284942|0.000569102238671|
