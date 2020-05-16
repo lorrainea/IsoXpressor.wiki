@@ -2,7 +2,7 @@
 
 To install IsoXtractor simply run the following command from within the downloaded IsoXtractor directory.
 
-`./pre-install.sh`
+`sudo ./pre-install.sh`
 
 ## Parameters
 ```
