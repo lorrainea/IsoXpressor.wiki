@@ -1,8 +1,8 @@
-**IsoXtractor outputs 4 csv files.**
+**IsoXpressor outputs 4 csv files.**
 
 ## reads.csv
 
-This csv file contains details of the isochore, including its class, GC level start position, end position within the chromosome and its size as well as containing the number of reads found within each isochore for each read file. A subset of the results for macaca mulatta described in [Input Files](https://github.com/lorrainea/IsoXtractor/wiki/Input-Files) will look like the following:
+This csv file contains details of the isochore, including its class, GC level start position, end position within the chromosome and its size as well as containing the number of reads found within each isochore for each read file. A subset of the results for macaca mulatta described in [Input Files](https://github.com/lorrainea/IsoXpressor/wiki/Input-Files) will look like the following:
 
 |Chromosome   |Isochore Class|GC Level|Isochore Start|Isochore End|Isochore Size|SRR2|SRR1|SRR3|SRR5|SRR4|
 |-------------|--------------|--------|--------------|------------|-------------|----|----|----|----|----|
@@ -16,7 +16,7 @@ This csv file contains details of the isochore, including its class, GC level st
 Isochores are split into 5 classes (**H1,H2,H3,L1,L2**) where (**H1, H2, H3**) are **GC-rich** (have a high GC level) and (**L1,L2**) are **GC-poor**.
 
 ## avg_exp.csv
-This csv file contains details of the isochore, including its class, GC level start position, end position within the chromosome and its size as well as the average normalized RPKM or TPM score for each read count. A subset of the results for macaca mulatta described in [Input Files](https://github.com/lorrainea/IsoXtractor/wiki/Input-Files) which correspond to the table above will look like the following:
+This csv file contains details of the isochore, including its class, GC level start position, end position within the chromosome and its size as well as the average normalized RPKM or TPM score for each read count. A subset of the results for macaca mulatta described in [Input Files](https://github.com/lorrainea/IsoXpressor/wiki/Input-Files) which correspond to the table above will look like the following:
 
 ### TPM
 
@@ -43,7 +43,7 @@ This csv file contains details of the isochore, including its class, GC level st
 **Conditions 1-5 correspond to the 5 read files that were input, if each condition corresponded to more than 1 read file, this average score would be over all the read files in a certain condition.**
 
 ## avg_exp_chromosome.csv
-This csv file contains the average normalized RPKM or TPM score for each chromosome. A subset of the results for macaca mulatta described in [Input Files](https://github.com/lorrainea/IsoXtractor/wiki/Input-Files) will look like the following:
+This csv file contains the average normalized RPKM or TPM score for each chromosome. A subset of the results for macaca mulatta described in [Input Files](https://github.com/lorrainea/IsoXpressor/wiki/Input-Files) will look like the following:
 
 ### TPM
 Chromosome|Condition 1 avg|Condition 2 avg|Condition 3 avg|Condition 4 avg|Condition 5 avg|Count|
@@ -59,7 +59,7 @@ Chromosome|Condition 1 avg|Condition 2 avg|Condition 3 avg|Condition 4 avg|Condi
 
 
 ## expression.csv
-This csv file contains the average normalized RPKM or TPM score for each isochore class. A subset of the results for macaca mulatta described in [Input Files](https://github.com/lorrainea/IsoXtractor/wiki/Input-Files) will look like the following:
+This csv file contains the average normalized RPKM or TPM score for each isochore class. A subset of the results for macaca mulatta described in [Input Files](https://github.com/lorrainea/IsoXpressor/wiki/Input-Files) will look like the following:
 
 ### TPM
 
