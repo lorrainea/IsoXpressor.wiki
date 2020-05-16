@@ -1,9 +1,9 @@
-## IsoXtractor: A tool to assess transcriptional activity within isochores
+## IsoXpressor: A tool to assess transcriptional activity within isochores
 Copyright (C) 2020 Lorraine A. K. Ayad
 
-Description: Given an input genome, a directory with read files and a conditions file (denoting which read corresponds to which condition), IsoXtractor assesses the transcriptional activity within the isochores of the genome by computing the average TPM (Transcripts Per Kilobase Million) or RPKM (Reads Per Kilobase Million) metric for the number of reads identified in each isochore for each condition.
+Description: Given an input genome, a directory with read files and a conditions file (denoting which read corresponds to which condition), IsoXpressor assesses the transcriptional activity within the isochores of the genome by computing the average TPM (Transcripts Per Kilobase Million) or RPKM (Reads Per Kilobase Million) metric for the number of reads identified in each isochore for each condition.
 
-Use the sidebar (right) to install and run IsoXtractor.
+Use the sidebar (right) to install and run IsoXpressor.
 
 ***
 
