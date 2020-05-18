@@ -2,21 +2,14 @@
 
 The following programs and libraries are required to run IsoXpressor:
 
-python 2.7
-
-libgd
-
-giflib
-
-gdmodule
-
-Pillow
-
-matplotlib
-
-biopython
-
-numpy
+* python 2.7
+* libgd
+* giflib
+* gdmodule
+* Pillow
+* matplotlib
+* biopython
+* numpy
 
 These can be installed on Ubuntu using:
 
