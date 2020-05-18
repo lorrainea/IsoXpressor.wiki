@@ -70,4 +70,12 @@ IsoXpressor also makes use of the external tool [REAL](https://github.com/solona
 ## Example run
 The mandatory files for this run can be found in [Input Files](https://github.com/lorrainea/IsoXpressor/wiki/Input-Files) page. We will leave the majority of the optional parameters as default.
 
-`python IsoXpressor.py -g macaca.ca -r reads -c conditions.csv -t 8 -a RPKM`
+`python IsoXpressor.py -g macaca.fa -r reads -c conditions.csv -t 8 -a RPKM -o out`
+
+Note that each module can be run individually. reads.py can be run to compute the raw counts of the number of reads within each isochore if isoSegmenter and REAL have already been run.
+
+`python reads.py -o out -t 8`
+
+analysis.py can be run if the raw reads have already been computed and the user would like to compute the RPKM or TPM score for each isochore and condition.
+
+`python analysis.py -o out -c conditions.csv -a RPKM`
