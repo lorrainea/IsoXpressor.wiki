@@ -1,8 +1,27 @@
 ## Installation
 
+The following programs and libraries are required to run IsoXpressor:
+
+python 2.7
+libgd
+giflib
+gdmodule
+Pillow
+matplotlib
+biopython
+numpy
+
+These can be installed on Ubuntu using:
+
+`sudo apt-get install libgd-dev libgif-dev`
+
+and
+
+`sudo apt-get install python-gd python-imaging python-matplotlib python-biopython python-numpy`
+
 To install IsoXpressor simply run the following command from within the downloaded IsoXpressor directory.
 
-`sudo ./pre-install.sh`
+`./pre-install.sh`
 
 ## Parameters
 ```
