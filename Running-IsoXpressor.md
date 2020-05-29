@@ -2,7 +2,7 @@
 
 The following programs and libraries are required to run IsoXpressor:
 
-* python 2.7
+* python 2.7 or above
 * libgd
 * giflib
 * gdmodule
