@@ -27,6 +27,17 @@ and
 
 `sudo yum install python python-imaging python-matplotlib python-biopython python-numpy`
 
+### Install dependencies using pip (to install python packages)
+`pip install numpy`
+
+`pip install Pillow`
+
+`pip install matplotlib`
+
+`pip install gdmodule`
+
+`pip install biopython`
+
 To install IsoXpressor simply run the following command from within the downloaded IsoXpressor directory.
 
 `./pre-install.sh`
