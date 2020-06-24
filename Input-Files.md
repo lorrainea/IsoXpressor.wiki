@@ -46,14 +46,14 @@ This is a csv file storing the read names (removing the file type) and which con
 
 where SRR1.fasta is the file name corresponding to the downloaded file of GSM2310522 and SRR2.fasta is the file name corresponding to the downloaded file of GSM2310523 etc. The conditions file may look like the following and be saved in a file named **conditions.csv**:
 
-SRR1,1
+SRR1,1,2-cell
 
-SRR2,2
+SRR2,2,4-cell
 
-SRR3,3
+SRR3,3,8-cell
 
-SRR4,4
+SRR4,4,Morula
 
-SRR5,5
+SRR5,5,Blastula
 
-**Note that although the conditions may not be integers, such as in the case of Macaca mulatta, the reads must be labelled with integers 1-k where k is the number of conditions.**
+**Note that although the conditions may not be integers, such as in the case of Macaca mulatta, the reads must be labelled with integers 1-k where k is the number of conditions. The condition names are placed at the end of each row of the csv file**
