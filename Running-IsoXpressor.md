@@ -117,3 +117,7 @@ Note that each module can be run individually. reads.py can be run to compute th
 analysis.py can be run if the raw reads have already been computed and the user would like to compute the RPKM or TPM score for each isochore and condition.
 
 `python analysis.py -o out -c conditions.csv -a RPKM`
+
+graphs.py can be run to output the chromosome profiles in a visual format given that the analysis has been completed.
+
+`python graphs.py -o out -c conditions.csv -a RPKM`
