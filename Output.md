@@ -75,3 +75,8 @@ isochore family|Condition 1 avg|Condition 2 avg|Condition 3 avg|Condition 4 avg|
 H2|0.000780301753243|0.000924705272929|0.000946967386999|0.000983117646503|0.000874258293574|659|
 L1|4.68536282713E-05|7.1700117143E-05|5.27852977841E-05|6.13027292637E-05|9.62060075623E-05|528|
 
+
+## chromosome_profiles Folder
+This folder will contain a visual representation of the chromosome profiles as seen below.
+![Chromosome 19 RPKM](https://github.com/lorrainea/IsoXpressor/blob/master/ch19_RPKM.jpg)
+
